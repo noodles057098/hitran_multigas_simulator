@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / Build
+build/
+dist/
+*.spec
+*.exe
+*.pkg
+
+# Local Data (Large files)
+hitran_database/
+hitran_runtime/
+*.data
+*.header
+*.par
+
+# Release folders (Artifacts)
+HITRAN_Release_v*/
+release-v*.zip
+
+# IDEs
+.vscode/
+.idea/
+
+# Other
+*.log
+*.tmp
+

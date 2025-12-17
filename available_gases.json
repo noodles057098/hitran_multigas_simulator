@@ -1,0 +1,448 @@
+[
+    {
+        "id": 1,
+        "name": "H2O",
+        "isotopologues": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+        ]
+    },
+    {
+        "id": 2,
+        "name": "CO2",
+        "isotopologues": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+        ]
+    },
+    {
+        "id": 3,
+        "name": "O3",
+        "isotopologues": [
+            1,
+            2,
+            3,
+            4,
+            5
+        ]
+    },
+    {
+        "id": 4,
+        "name": "N2O",
+        "isotopologues": [
+            1,
+            2,
+            3,
+            4,
+            5
+        ]
+    },
+    {
+        "id": 5,
+        "name": "CO",
+        "isotopologues": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+        ]
+    },
+    {
+        "id": 6,
+        "name": "CH4",
+        "isotopologues": [
+            1,
+            2,
+            3,
+            4
+        ]
+    },
+    {
+        "id": 7,
+        "name": "O2",
+        "isotopologues": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 8,
+        "name": "NO",
+        "isotopologues": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 9,
+        "name": "SO2",
+        "isotopologues": [
+            1,
+            2,
+            3,
+            4
+        ]
+    },
+    {
+        "id": 10,
+        "name": "NO2",
+        "isotopologues": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 11,
+        "name": "NH3",
+        "isotopologues": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 12,
+        "name": "HNO3",
+        "isotopologues": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 13,
+        "name": "OH",
+        "isotopologues": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 14,
+        "name": "HF",
+        "isotopologues": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 15,
+        "name": "HCl",
+        "isotopologues": [
+            1,
+            2,
+            3,
+            4
+        ]
+    },
+    {
+        "id": 16,
+        "name": "HBr",
+        "isotopologues": [
+            1,
+            2,
+            3,
+            4
+        ]
+    },
+    {
+        "id": 17,
+        "name": "HI",
+        "isotopologues": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 18,
+        "name": "ClO",
+        "isotopologues": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 19,
+        "name": "OCS",
+        "isotopologues": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+        ]
+    },
+    {
+        "id": 20,
+        "name": "H2CO",
+        "isotopologues": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 21,
+        "name": "HOCl",
+        "isotopologues": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 22,
+        "name": "N2",
+        "isotopologues": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 23,
+        "name": "HCN",
+        "isotopologues": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 24,
+        "name": "CH3Cl",
+        "isotopologues": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 25,
+        "name": "H2O2",
+        "isotopologues": [
+            1
+        ]
+    },
+    {
+        "id": 26,
+        "name": "C2H2",
+        "isotopologues": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 27,
+        "name": "C2H6",
+        "isotopologues": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 28,
+        "name": "PH3",
+        "isotopologues": [
+            1
+        ]
+    },
+    {
+        "id": 29,
+        "name": "COF2",
+        "isotopologues": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 31,
+        "name": "H2S",
+        "isotopologues": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 32,
+        "name": "HCOOH",
+        "isotopologues": [
+            1
+        ]
+    },
+    {
+        "id": 33,
+        "name": "HO2",
+        "isotopologues": [
+            1
+        ]
+    },
+    {
+        "id": 34,
+        "name": "O",
+        "isotopologues": [
+            1
+        ]
+    },
+    {
+        "id": 36,
+        "name": "NOp",
+        "isotopologues": [
+            1
+        ]
+    },
+    {
+        "id": 37,
+        "name": "HOBr",
+        "isotopologues": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 38,
+        "name": "C2H4",
+        "isotopologues": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 39,
+        "name": "CH3OH",
+        "isotopologues": [
+            1
+        ]
+    },
+    {
+        "id": 40,
+        "name": "CH3Br",
+        "isotopologues": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 41,
+        "name": "CH3CN",
+        "isotopologues": [
+            1
+        ]
+    },
+    {
+        "id": 43,
+        "name": "C4H2",
+        "isotopologues": [
+            1
+        ]
+    },
+    {
+        "id": 44,
+        "name": "HC3N",
+        "isotopologues": [
+            1
+        ]
+    },
+    {
+        "id": 45,
+        "name": "H2",
+        "isotopologues": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 46,
+        "name": "CS",
+        "isotopologues": [
+            1,
+            2,
+            3,
+            4
+        ]
+    },
+    {
+        "id": 47,
+        "name": "SO3",
+        "isotopologues": [
+            1
+        ]
+    },
+    {
+        "id": 48,
+        "name": "C2N2",
+        "isotopologues": [
+            1
+        ]
+    },
+    {
+        "id": 49,
+        "name": "COCl2",
+        "isotopologues": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 50,
+        "name": "SO",
+        "isotopologues": [
+            1,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 51,
+        "name": "CH3F",
+        "isotopologues": [
+            1
+        ]
+    },
+    {
+        "id": 52,
+        "name": "GeH4",
+        "isotopologues": [
+            1,
+            2,
+            3,
+            4,
+            5
+        ]
+    },
+    {
+        "id": 53,
+        "name": "CS2",
+        "isotopologues": [
+            1,
+            2,
+            3,
+            4
+        ]
+    },
+    {
+        "id": 54,
+        "name": "CH3I",
+        "isotopologues": [
+            1
+        ]
+    }
+]
